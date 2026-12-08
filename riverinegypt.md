@@ -12,7 +12,7 @@
 ## Setup
 - Place all the pyramids in the bag. If using three bags, separate the pyramids by size, one size for each bag.
 - Draw 3 large, 3 medium, and 3 small pieces from the bag. Place these in a line between the two players. If using playing cards, lay the playing cards face down in a line first and place the pieces on top of them, one piece per card. These are the nine segments of river you'll be battling for.
-- Each player draws a large, a medium, and a small. This forms their hand.
+- Each player draws a large, a medium, and a small. This forms their hand. Their hand must stay hidden at all times.
 - Choose a player to go first.
 
 <img src="images/river_setup.svg" width="600">
