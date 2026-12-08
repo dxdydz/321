@@ -29,10 +29,9 @@
 - You must play a piece, if able. If you are unable to play a piece, due to all segments either having been claimed or having 2 of your pieces already played to them, then you do not play any piece. You may still claim river segments on your turn, however.
 
 ### Claim a River Segment
-- If you have played two pieces to a river segment, you might be able to claim it.
 - You may only claim **one** river segment per turn, and you may only claim after playing a piece from your hand and before drawing a replacement piece. It does not need to be the river segment you just played a piece to.
 - For the purposes of claiming river segments, you are comparing the strength of the set of your three pieces (the two you've played + the river piece) against the strength of the set of your opponent's pieces (the ones they've played + the river piece) for that segment.
-- If you are able to prove that your opponent would be unable to produce a **stronger** set than the one you've played, you may claim that segment.
+- If you are able to prove that your opponent would be unable to produce a **stronger** set than the one you've played, you may claim that segment without finishing your set or waiting for your opponent to finish theirs.
 - When you claim a segment, move the river piece (and its card) back behind your pieces, as though you are playing it as a third piece. This makes it clear that the segment is no longer in dispute.
 - The relative strength of three-piece sets is described in the section [Comparing Sets of Pieces](#comparing-sets-of-pieces)
 
